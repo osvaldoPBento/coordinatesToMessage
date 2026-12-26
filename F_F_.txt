@@ -1,0 +1,58 @@
+Coding assessment input data example
+Published using Google Docs
+Report abuse
+Learn more
+Coding assessment input data example
+Updated automatically every 5 minutes
+This is an example document showing the format of the input data for the coding assessment exercise.
+x-coordinate
+Character
+y-coordinate
+0
+█
+0
+0
+█
+1
+0
+█
+2
+1
+▀
+1
+1
+▀
+2
+2
+▀
+1
+2
+▀
+2
+3
+▀
+2
+5
+█
+0
+6
+█
+0
+6
+█
+1
+6
+▀
+2
+7
+▀
+0
+7
+▀
+1
+7
+▀
+2
+8
+▀
+3
